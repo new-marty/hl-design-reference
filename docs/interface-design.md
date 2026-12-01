@@ -119,6 +119,22 @@ Each principle has four parts. **Why**: the mechanism or the evidence. **How to 
 
 **Sources:** [NN/g, Tabs, Used Right](https://www.nngroup.com/articles/tabs-used-right/)
 
+### Place a scope control directly on the region it changes
+
+**Why.** Users assume a period switcher, filter or view control at the top of a screen governs everything directly beneath it. When a header picker leaves the first card untouched because that card is all-time or point-in-time, the control feels broken and forces the reader to hunt for what actually updated. NN/g's research on search and filter scopes shows that users routinely misread which scope is active unless the control sits directly with the data it filters and names its scope explicitly.
+
+**How to apply.**
+- Put period and filter controls directly above the region they filter, never above unscoped snapshot cards.
+- Separate all-time or point-in-time summaries (such as a running total) from period-scoped sections, either visually or on separate views.
+- For frequent adjacent steps (previous/next month or week), use a single-tap inline stepper or segmented control rather than hiding switching inside a modal sheet or dropdown.
+- Give immediate visual feedback inside the scoped region when the control changes.
+
+**When it is broken.** A month picker in the page header that opens a 12-item modal sheet, while the very first card below the header shows an all-time balance that never changes when a different month is picked.
+
+**See:** [NN/g guidance on keeping scope explicit and matching user mental models](https://www.nngroup.com/articles/mental-models/); [why dropdowns and modal pickers should be a last resort for frequent small-set choices](https://www.lukew.com/ff/1950/dropdowns-should-be-the-ui-of-last-resort)
+
+**Sources:** [NN/g, Mental Models](https://www.nngroup.com/articles/mental-models/); [NN/g, Proximity Principle in Visual Design](https://www.nngroup.com/articles/gestalt-proximity/); [Wroblewski, Dropdowns Should be the UI of Last Resort](https://www.lukew.com/ff/1950/dropdowns-should-be-the-ui-of-last-resort)
+
 ### Disclose progressively, in no more than two levels
 
 **Why.** Showing the few common options first and deferring the rare ones makes an application easier to learn and less error-prone, while still giving experts the power they need. NN/g reports that designs going beyond two disclosure levels typically have low usability because people get lost between levels.
@@ -485,6 +501,25 @@ Jakob Nielsen's ten heuristics are broad rules of thumb for interaction design. 
 
 **Sources:** [Apple HIG, Writing](https://developer.apple.com/design/human-interface-guidelines/writing); [NN/g, Cancel vs. Close](https://www.nngroup.com/articles/cancel-vs-close/)
 
+### Cut redundant helper copy and permanent explanations
+
+**Why.** Large language models exhibit a measurable verbosity bias—preferring longer outputs even when quality is equal (Saito et al. 2023; Dubois et al. 2024). In interface code this shows up as permanent explanatory sentences that restate what headings, buttons and status badges already communicate (dhythm's six-model UI benchmark, 2026). Microsoft's UI Text guidelines explicitly warn that redundant text wastes screen space, raises cognitive load and weakens primary actions, and Apple HIG restricts instructional guidance to first-run onboarding or on-demand disclosure rather than permanent prose on everyday screens.
+
+**How to apply.**
+- Ask **"Would I write this if I were coding the screen by hand?"** for every subtitle, disclaimer and helper line. If a human writing the screen from scratch would omit it because the label or control already conveys it, delete it.
+- Audit for the three recurring AI verbosity patterns:
+  1. **Explanatory sentences under headings** that merely restate the heading ("Browse and reserve available items here" under "Equipment list").
+  2. **Wordy verb-phrase buttons** ("Reserve this item" inside an item card where "Reserve" is unambiguous).
+  3. **Duplicate status text beside badges** ("Available" pill followed by "Ready to use immediately").
+- Move genuine accounting caveats, definitions and methodology notes behind on-demand disclosure (an `i` / `?` icon, desktop tooltip or detail sheet) so repeat users see only the labels and numbers they act on.
+- Keep required operating constraints visible; only hide secondary explanations, and never replace a field label with a disappearing placeholder.
+
+**When it is broken.** A daily summary card that permanently displays two sentences of formula caveats and settlement schedules underneath its figures, or a list view that explains how to click rows on every visit.
+
+**See:** [six-model before/after comparison of AI-generated UIs with and without a two-line anti-verbosity rule](https://note.com/dhythm/n/n75f78a70e9cc); [Microsoft Win32 UI Text guidance on removing redundant text across titles, instructions and buttons](https://learn.microsoft.com/en-us/windows/win32/uxguide/text-ui)
+
+**Sources:** [Saito et al., "Verbosity Bias in Preference Labeling by Large Language Models", arXiv:2310.10076, 2023](https://arxiv.org/abs/2310.10076); [Dubois et al., "Length-Controlled AlpacaEval", arXiv:2404.04475, 2024](https://arxiv.org/abs/2404.04475); [dhythm, "AI が作る UI は、余計な説明文がついてくる" (six-model UI benchmark), note, 2026](https://note.com/dhythm/n/n75f78a70e9cc); [Microsoft Learn, User Interface Text (Win32 UX Guide)](https://learn.microsoft.com/en-us/windows/win32/uxguide/text-ui); [Apple HIG, Onboarding](https://developer.apple.com/design/human-interface-guidelines/onboarding); [NN/g, Concise, Scannable, and Objective](https://www.nngroup.com/articles/concise-scannable-and-objective-how-to-write-for-the-web/); [NN/g, Mobile Instructional Overlays](https://www.nngroup.com/articles/mobile-instructional-overlay/)
+
 ### Write numbers as numerals, with units and one consistent format
 
 **Why.** Numerals catch the eye of people scanning for facts better than spelled-out numbers. Consistent formatting lets numbers be compared at a glance.
@@ -749,18 +784,22 @@ Jakob Nielsen's ten heuristics are broad rules of thumb for interaction design. 
 
 Books, papers and essays
 - Christensen, C. M., Hall, T., Dillon, K., Duncan, D. S. (2016). Know Your Customers' "Jobs to Be Done". Harvard Business Review. https://hbr.org/2016/09/know-your-customers-jobs-to-be-done
+- Dubois, Y., Galambosi, B., Liang, P., Hashimoto, T. B. (2024). Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators. https://arxiv.org/abs/2404.04475
+- dhythm (2026). AI が作る UI は、余計な説明文がついてくる (Six-model UI verbosity benchmark). https://note.com/dhythm/n/n75f78a70e9cc
 - Fitts, P. M. (1954). The information capacity of the human motor system in controlling the amplitude of movement. Journal of Experimental Psychology, 47(6). https://doi.org/10.1037/h0055392
 - Hick, W. E. (1952). On the rate of gain of information. Quarterly Journal of Experimental Psychology, 4(1). https://doi.org/10.1080/17470215208416600
 - Hoober, S. (2013). How Do Users Really Hold Mobile Devices? UXmatters. https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php
 - Kohavi, R., Tang, D., Xu, Y. (2020). Trustworthy Online Controlled Experiments. https://experimentguide.com/
 - Norman, D. (2013). The Design of Everyday Things, Revised and Expanded Edition. https://jnd.org/books/the-design-of-everyday-things-revised-and-expanded-edition/
 - Raskin, A. (2007). Never Use a Warning When You Mean Undo. A List Apart. https://alistapart.com/article/neveruseawarning/
+- Saito, K., Wachi, A., Wataoka, K., Akimoto, Y. (2023). Verbosity Bias in Preference Labeling by Large Language Models. https://arxiv.org/abs/2310.10076
 - Wroblewski, L. (2013). Mobile Design Details: Avoid The Spinner. https://www.lukew.com/ff/1797/mobile-design-details-avoid-the-spinner
 - Wroblewski, L. (2015). Dropdowns Should be the UI of Last Resort. https://www.lukew.com/ff/1950/dropdowns-should-be-the-ui-of-last-resort
 - Laws of UX, Hick's Law (secondary summary). https://lawsofux.com/hicks-law/
 
 Platform guidelines
-- Apple Human Interface Guidelines: [Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility), [Buttons](https://developer.apple.com/design/human-interface-guidelines/buttons), [Feedback](https://developer.apple.com/design/human-interface-guidelines/feedback), [Loading](https://developer.apple.com/design/human-interface-guidelines/loading), [Motion](https://developer.apple.com/design/human-interface-guidelines/motion), [Progress indicators](https://developer.apple.com/design/human-interface-guidelines/progress-indicators), [Tab bars](https://developer.apple.com/design/human-interface-guidelines/tab-bars), [Text fields](https://developer.apple.com/design/human-interface-guidelines/text-fields), [Typography](https://developer.apple.com/design/human-interface-guidelines/typography), [Writing](https://developer.apple.com/design/human-interface-guidelines/writing)
+- Apple Human Interface Guidelines: [Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility), [Buttons](https://developer.apple.com/design/human-interface-guidelines/buttons), [Feedback](https://developer.apple.com/design/human-interface-guidelines/feedback), [Loading](https://developer.apple.com/design/human-interface-guidelines/loading), [Motion](https://developer.apple.com/design/human-interface-guidelines/motion), [Onboarding](https://developer.apple.com/design/human-interface-guidelines/onboarding), [Progress indicators](https://developer.apple.com/design/human-interface-guidelines/progress-indicators), [Tab bars](https://developer.apple.com/design/human-interface-guidelines/tab-bars), [Text fields](https://developer.apple.com/design/human-interface-guidelines/text-fields), [Typography](https://developer.apple.com/design/human-interface-guidelines/typography), [Writing](https://developer.apple.com/design/human-interface-guidelines/writing)
+- Microsoft Learn: [User Interface Text (Win32 UX Guidelines)](https://learn.microsoft.com/en-us/windows/win32/uxguide/text-ui)
 - Google: [Android Accessibility Help, Touch target size](https://support.google.com/accessibility/android/answer/7101858); [Material Components for Android, Motion theming](https://github.com/material-components/material-components-android/blob/master/docs/theming/Motion.md); [web.dev, Interaction to Next Paint](https://web.dev/articles/inp); [web.dev, Offline UX design guidelines](https://web.dev/articles/offline-ux-design-guidelines)
 - MDN: [prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion)
 
@@ -783,6 +822,7 @@ Nielsen Norman Group articles
 - [Beyond Blue Links: Making Clickable Elements Recognizable](https://www.nngroup.com/articles/clickable-elements/)
 - [Cancel vs. Close](https://www.nngroup.com/articles/cancel-vs-close/)
 - [Card Sorting](https://www.nngroup.com/articles/card-sorting-definition/)
+- [Concise, Scannable, and Objective: How to Write for the Web](https://www.nngroup.com/articles/concise-scannable-and-objective-how-to-write-for-the-web/)
 - [Confirmation Dialogs Can Prevent User Errors, If Not Overused](https://www.nngroup.com/articles/confirmation-dialog/)
 - [Date-Input Form Fields](https://www.nngroup.com/articles/date-input/)
 - [Define Stronger A/B Test Variations Through UX Research](https://www.nngroup.com/articles/ab-testing-and-ux-research/)
@@ -805,6 +845,7 @@ Nielsen Norman Group articles
 - [Memory Recognition and Recall in User Interfaces](https://www.nngroup.com/articles/recognition-and-recall/)
 - [Mental Models and User Experience Design](https://www.nngroup.com/articles/mental-models/)
 - [Minimize Cognitive Load to Maximize Usability](https://www.nngroup.com/articles/minimize-cognitive-load/)
+- [Mobile Instructional Overlays and Coach Marks](https://www.nngroup.com/articles/mobile-instructional-overlay/)
 - [Mobile User Experience: Limitations and Strengths](https://www.nngroup.com/articles/mobile-ux/)
 - [Modes in User Interfaces](https://www.nngroup.com/articles/modes/)
 - [Parallel & Iterative Design + Competitive Testing](https://www.nngroup.com/articles/parallel-and-iterative-design/)

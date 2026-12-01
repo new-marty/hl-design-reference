@@ -32,6 +32,24 @@ How to read an entry:
 
 ## Process
 
+### Lock IA, page transitions, component inventory and wireframes before building screens
+
+**(strong)** Before rebuilding individual screens in production code, design and review the
+whole-app structure first: what screens exist, how pages transition between each other, what
+belongs on each screen (and what does not), the full reusable component inventory, and
+wireframes. Fixing a screen piecemeal without settling IA and shared components wastes rounds.
+
+Rejected: coding individual live screens before reviewing the full component list, page
+transitions and screen wireframes.
+
+Agrees with: [Organise content by the user's mental model and test the labels](interface-design.md#organise-content-by-the-users-mental-model-and-test-the-labels); [Build every component from shared tokens](visual-design.md#build-every-component-from-shared-tokens-and-fix-a-drift-everywhere-at-once).
+
+> 先にDesign systemとワイヤーフレームをやった方がいいのでは？コンポーネント一覧を作ってそれをレビューするのと、ページ遷移とかがちゃんと設計できてるか、何を置くかを設計できてるかが先だと思う
+>
+> Shouldn't we do the design system and wireframes first? Making a component inventory to review,
+> and making sure page transitions and what goes on each screen are properly designed, should come
+> first. (2026-12-01)
+
 ### Show every design question as a screen
 
 **(strong)** He decides from what he can see. Each option comes as a drawn screen, not a
@@ -1122,6 +1140,24 @@ Agrees with: [Write in plain words, front-loaded for people who scan](interface-
 > No, the log is far too long, with lots of unnecessary information. What's the minimum I need to
 > know? (2026-09-25)
 
+### Cut AI-style permanent explanations; keep only what a human would hand-code
+
+**(strong)** Interfaces built by AI agents routinely attach redundant explanatory sentences under
+headings, verbose button copy and permanent accounting caveats that nobody reads after day one.
+Strip permanent helper prose ruthlessly and move genuine caveats behind on-demand disclosure
+(`?` / `i` or detail sheets).
+
+Rejected: permanent two-line disclaimers and formula notes sitting under figures on everyday cards.
+
+Agrees with: [Cut redundant helper copy and permanent explanations](interface-design.md#cut-redundant-helper-copy-and-permanent-explanations); [Subtract additive AI clutter](visual-design.md#subtract-additive-ai-clutter-cards-in-cards-chrome-filler-copy).
+
+> http://note.com/dhythm/n/n75f78a70e9cc これは意識して。似たようなことを徹底的に調査してKnowledge bankにも入れたいくらい
+>
+> Keep this article in mind. I want to thoroughly research similar patterns and add them to the
+> knowledge bank too. (2026-12-01)
+
+**See:** [dhythm's six-model benchmark of redundant UI copy in AI-generated screens](https://note.com/dhythm/n/n75f78a70e9cc)
+
 ### One language per interface
 
 **(stated)** Never mix languages on a screen. Offer separate language modes in settings if both
@@ -1755,6 +1791,29 @@ Agrees with: [Review against stated goals, with independent evaluators and sever
 > (Shared as the reference for colour usage and palettes, 2026-11-13)
 
 **See:** [Laws of UX, each law with its illustration](https://lawsofux.com/); [Nielsen's 10 heuristics with an example image for each](https://www.nngroup.com/articles/ten-usability-heuristics/)
+
+### MUI System Palette as a documentation pattern (how, not the look)
+
+**(stated)** When building an interactive Storybook-style design system, reference [MUI System
+Palette](https://mui.com/system/palette/) for *how* a design system documents tokens and
+component usage—live previews grouped by how developers apply them, clear role rules and
+copyable code—without adopting MUI's visual style or naming conventions.
+
+Rejected: transplanting MUI's visual look or fake `palette.*` APIs onto a product with its own
+aesthetic.
+
+Agrees with: [Learn from products with good UX, not from the same category](#learn-from-products-with-good-ux-not-from-the-same-category).
+
+> storybook的なデザインシステムも作ろう。muiが参考https://mui.com/system/palette/
+>
+> Let's also build a Storybook-style design system. MUI is a good reference:
+> https://mui.com/system/palette/ (2026-12-01)
+
+> muiのuiとかではなくどうやってやるかをさんこうに
+>
+> Not MUI's UI itself—use *how* they do it as the reference. (2026-12-01)
+
+**See:** [MUI System Palette documentation structure](https://mui.com/system/palette/)
 
 ### Design-craft collections
 

@@ -807,6 +807,21 @@ a screen where the data itself is hard to find.
 
 **Sources:** [Refactoring UI](https://www.refactoringui.com/) (book), ch. "Use fewer borders"; [Harley, NN/g, Common Region, 2020](https://www.nngroup.com/articles/common-region/); [Brown, NN/g, Glassmorphism, 2024](https://www.nngroup.com/articles/glassmorphism/); [Anthropic, Claude Cookbook](https://github.com/anthropics/claude-cookbooks/blob/main/coding/prompting_for_frontend_aesthetics.ipynb)
 
+### Subtract additive AI clutter (cards-in-cards, chrome, filler copy)
+
+**Why.** Coding agents build interfaces by addition: filling whitespace with nested card borders, decorative icons beside every heading, permanent disclaimers and redundant badges to look complete (dhythm 2026; Boussioux, Zhao and Cho 2026). High-craft visual design works by subtraction—removing wrappers, dividers and explanatory chrome until every remaining element carries information or aids scanning.
+
+**How to apply.**
+- Audit every generated view for card-in-card nesting; replace inner boxes with whitespace, alignment or a single hairline divider.
+- Remove decorative icons attached to routine sub-headings and labels unless the icon helps distinguish peers at a glance.
+- Apply the "Would I add this if coding by hand?" test to every badge, eyebrow and helper sentence; delete whatever fails.
+
+**When it is broken.** Every metric wrapped in its own bordered box inside a card, an icon glued to every section header, and two lines of helper text filling every blank space.
+
+**See:** [six-model UI comparison showing additive AI clutter vs trimmed interfaces](https://note.com/dhythm/n/n75f78a70e9cc); [filter menu with redundant boxes vs without](https://www.nngroup.com/articles/common-region/#toc-caution-overuse-creates-clutter-4)
+
+**Sources:** [dhythm, "AI が作る UI は、余計な説明文がついてくる", note, 2026](https://note.com/dhythm/n/n75f78a70e9cc); [Refactoring UI](https://www.refactoringui.com/) (book), ch. "Use fewer borders"; [Harley, NN/g, Common Region, 2020](https://www.nngroup.com/articles/common-region/); [Boussioux, Zhao and Cho, arXiv:2609.38183, 2026](https://arxiv.org/abs/2609.38183)
+
 ### Be distinctive in the surface, conventional in the behaviour
 
 **Why.** Some sameness is healthy: products built from the same medium arrive at similar
@@ -847,6 +862,7 @@ Research and practitioner writing
 - Adam Wathan and Steve Schoger, Refactoring UI: [the book](https://www.refactoringui.com/), [Building Your Color Palette](https://www.refactoringui.com/previews/building-your-color-palette)
 - Björn Ottosson, [A perceptual color space for image processing](https://bottosson.github.io/posts/oklab/), 2020
 - Andrey Sitnik and Travis Turner, [OKLCH in CSS: why we moved from RGB and HSL](https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl), Evil Martians
+- dhythm, [AI が作る UI は、余計な説明文がついてくる](https://note.com/dhythm/n/n75f78a70e9cc), note, 2026
 - Adrian Roselli, [WCAG3 Contrast as of April 2026](https://adrianroselli.com/2026/04/wcag3-contrast-as-of-april-2026.html)
 - Inclusive Reading Technologies, [APCA in a Nutshell](https://git.apcacontrast.com/documentation/APCA_in_a_Nutshell.html)
 - Josh W. Comeau, [Designing Beautiful Shadows in CSS](https://www.joshwcomeau.com/css/designing-shadows/), 2021
