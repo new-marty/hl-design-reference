@@ -50,6 +50,37 @@ Agrees with: [Organise content by the user's mental model and test the labels](i
 > and making sure page transitions and what goes on each screen are properly designed, should come
 > first. (2026-12-01)
 
+### Design and agree on core data-visualisation stories before screens; show visual catalogues instead of engineering tables
+
+**(strong)** A design studio for review must lead with the product's core concept, rich live
+data-visualisation stories (covering every chart type the product relies on), visual component
+galleries and clearly labelled open A/B decisions—never raw engineering tables (Keep/Cut text lists,
+file paths, migration statuses) or mixed historical examples. Turning dense numbers into effortless
+visualisations is the product's core value, so chart components must be designed and approved before
+assembling pages.
+
+Rejected: text-only Keep/Cut route tables; file-path/migration component inventory tables; a design
+studio with only one chart story; compare tabs that mix already-shipped examples with open
+decisions.
+
+Agrees with: [Show every design question as a screen](#show-every-design-question-as-a-screen); [Separate primary signal from raw noise and reference baselines](data-visualization.md#separate-primary-signal-from-raw-noise-and-reference-baselines).
+
+> Whole-App IA & Page TransitionsのKeep Cutがよくわからない。イメージもつかない
+> Component Inventory — All 30 Screens これもなんのためかわかんなかった
+> Storyはもっと充実させてからページを作った方がいい気がするけどどうだろう。例えばData Visualizationなんてこのアプリのコアなのに１つしかない。デジタル庁とか他の参考サイトもたくさん渡している。これらをデザインしてから合意してからの方が手戻りがないんじゃないかと思った。
+> Compareも例なのか既に比較するのかわかんなかった。使い方もわかんなかった。
+> コアコンセプトとかも書いてあると良いと思った
+> どうしても数字と情報量が多くなるので可視化には工夫して欲しい。それがこのアプリの価値なので。
+>
+> I don't understand the Keep/Cut table in Whole-App IA & Page Transitions—I can't picture it. I
+> also didn't know what Component Inventory — All 30 Screens was for. Shouldn't we flesh out the
+> Stories more before building pages? For instance, Data Visualization is the core of this app, yet
+> there's only one. I've also shared the Digital Agency guidebook and many other reference sites.
+> Designing and agreeing on those first will avoid rework. I couldn't tell if Compare was examples
+> or actual comparisons to decide, or how to use it. Having the core concept written there would
+> also be good. There will inevitably be lots of numbers and information, so put real craft into
+> visualising them—that is the value of this app. (2026-12-01)
+
 ### Show every design question as a screen
 
 **(strong)** He decides from what he can see. Each option comes as a drawn screen, not a
@@ -1814,6 +1845,23 @@ Agrees with: [Learn from products with good UX, not from the same category](#lea
 > Not MUI's UI itself—use *how* they do it as the reference. (2026-12-01)
 
 **See:** [MUI System Palette documentation structure](https://mui.com/system/palette/)
+
+### Digital Agency Japan dashboard guidebook and data-visualisation design systems
+
+**(stated)** For dense dashboards, reference the [Digital Agency Japan Dashboard Design Practice
+Guidebook](https://www.digital.go.jp/resources/dashboard-guidebook) (and its [7-theme colour and
+layout templates](https://github.com/digital-go-jp/policy-dashboard-assets)), alongside established
+data-visualisation systems such as [IBM Carbon Data
+Visualization](https://carbondesignsystem.com/data-visualization/overview/get-started/), [AWS
+Cloudscape Charts](https://cloudscape.design/components/line-chart/), [From Data to
+Viz](https://www.data-to-viz.com/), [The Data Visualisation
+Catalogue](https://datavizcatalogue.com/), and domain patterns like [MacroFactor's Weight
+Trend](https://help.macrofactorapp.com/en/articles/21-weight-trend).
+
+> デジタル庁とか他の参考サイトもたくさん渡している。これらをデザインしてから合意してからの方が手戻りがないんじゃないかと思った。
+>
+> I've shared the Digital Agency guidebook and many other reference sites. Designing and agreeing
+> on those first will avoid rework. (2026-12-01)
 
 ### Design-craft collections
 

@@ -625,7 +625,23 @@ Each rule states what to do, why it works, how to check it, what failure looks l
 
 **See:** [Few Fig. 2: dashboard split across many screens](https://www.perceptualedge.com/articles/Whitepapers/Common_Pitfalls.pdf#page=6); [Few Fig. 13: everything prominent, nothing stands out](https://www.perceptualedge.com/articles/Whitepapers/Common_Pitfalls.pdf#page=14)
 
-**Sources:** [Few 2006, Common Pitfalls in Dashboard Design (Pitfalls 1, 3, 10, 11)](https://www.perceptualedge.com/articles/Whitepapers/Common_Pitfalls.pdf); [Apple HIG, Charting data](https://developer.apple.com/design/human-interface-guidelines/charting-data).
+**Sources:** [Few 2006, Common Pitfalls in Dashboard Design (Pitfalls 1, 3, 10, 11)](https://www.perceptualedge.com/articles/Whitepapers/Common_Pitfalls.pdf); [Apple HIG, Charting data](https://developer.apple.com/design/human-interface-guidelines/charting-data); [Digital Agency Japan, Dashboard Design Practice Guidebook](https://www.digital.go.jp/resources/dashboard-guidebook).
+
+### Separate primary signal from raw noise and reference baselines
+
+**Why.** On dense personal or operational dashboards, showing only raw daily readings exaggerates short-term noise, while showing only a smoothed line hides individual outliers. Digital Agency Japan's dashboard guidebook splits chart colour roles into Primary (the main series), Secondary (comparison or highlight) and Neutral (reference context), while Cloudscape and MacroFactor pair a prominent trend or active line with muted raw observations and explicit threshold lines so readers grasp direction and variance in one glance.
+
+**How to apply.**
+- Draw a smoothed moving average or trend line in the primary series colour over muted raw daily points when daily measurements fluctuate naturally (such as body weight or daily spending).
+- Draw reference targets, averages or pacing baselines in a dashed neutral stroke with an inline label instead of burying them in a legend.
+- Separate Primary, Secondary, Neutral and Semantic (positive/negative/alert) colour roles before picking individual hues; keep decorative shadows, 3D effects and excess decimal places off the plot.
+- Use established chart-selection trees (FT Visual Vocabulary, From Data to Viz, The Data Visualisation Catalogue) when choosing an encoding for a new metric.
+
+**When it is broken.** A jagged daily line drawn at full ink weight with no moving average, making normal 1% water-weight swings look like failure; five series drawn in equally loud colours with no visual hierarchy between signal and baseline.
+
+**See:** [MacroFactor trend line layered over raw scale readings](https://help.macrofactorapp.com/en/articles/21-weight-trend); [Digital Agency Japan 7-theme dashboard palette and layout templates](https://github.com/digital-go-jp/policy-dashboard-assets); [AWS Cloudscape time-series line chart with threshold and empty/error states](https://cloudscape.design/components/line-chart/); [IBM Carbon data visualization colour and accessibility guide](https://carbondesignsystem.com/data-visualization/overview/get-started/)
+
+**Sources:** [Digital Agency Japan, Dashboard Design Practice Guidebook](https://www.digital.go.jp/resources/dashboard-guidebook); [IBM Carbon Design System, Data Visualization](https://carbondesignsystem.com/data-visualization/overview/get-started/); [AWS Cloudscape Design System, Line Chart](https://cloudscape.design/components/line-chart/); [MacroFactor, Weight Trend](https://help.macrofactorapp.com/en/articles/21-weight-trend); [From Data to Viz](https://www.data-to-viz.com/); [The Data Visualisation Catalogue](https://datavizcatalogue.com/).
 
 ## Numbers in text
 
@@ -762,15 +778,24 @@ Guidelines and standards
 
 - Apple. Human Interface Guidelines: Charts. https://developer.apple.com/design/human-interface-guidelines/charts
 - Apple. Human Interface Guidelines: Charting data. https://developer.apple.com/design/human-interface-guidelines/charting-data
+- AWS Cloudscape Design System: Line Chart and data visualizations. https://cloudscape.design/components/line-chart/
 - Brewer, C., Harrower, M., & The Pennsylvania State University. ColorBrewer. https://colorbrewer2.org/ ; scheme types: https://colorbrewer2.org/learnmore/schemes_full.html
 - data.europa.eu. Guidelines for visualisation titles. https://data.europa.eu/apps/data-visualisation-guide/guidelines-for-visualisation-titles
+- Digital Agency Japan. Dashboard Design Practice Guidebook. https://www.digital.go.jp/resources/dashboard-guidebook ; policy-dashboard-assets: https://github.com/digital-go-jp/policy-dashboard-assets
 - Elavsky, F. Chartability. https://chartability.fizz.studio/
+- From Data to Viz (Holtz, Y., & Healy, C.). https://www.data-to-viz.com/
 - GOV.UK. A to Z style guide. https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/style-guides/a-to-z-style-guide/
+- IBM Carbon Design System: Data Visualization. https://carbondesignsystem.com/data-visualization/overview/get-started/
+- MacroFactor Knowledge Base: Weight Trend. https://help.macrofactorapp.com/en/articles/21-weight-trend
 - Office for National Statistics. Service Manual: Rounding. https://service-manual.ons.gov.uk/content/numbers/rounding
 - Office for National Statistics. Service Manual: Writing numbers. https://service-manual.ons.gov.uk/content/numbers/writing-numbers
 - Office for National Statistics. Service Manual: Percentages and percentage points. https://service-manual.ons.gov.uk/content/numbers/percentages
 - Office for National Statistics. Service Manual: Small multiple charts. https://service-manual.ons.gov.uk/data-visualisation/chart-types/small-multiple-charts
+- Semrush Intergalactic Design System: Data Display and D3 Charts. https://developer.semrush.com/intergalactic/data-display/d3-chart/d3-chart/
+- SmartHR Design System. https://smarthr.design/
+- The Data Visualisation Catalogue (Ribecca, S.). https://datavizcatalogue.com/
 - UK Government Analysis Function. Data visualisation: charts. https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/
+- Visa Chart Components (accessibility-first web charts). https://github.com/visa/visa-chart-components
 - W3C. Understanding SC 1.4.1: Use of Color (WCAG 2.2). https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html
 - W3C. Understanding SC 1.4.11: Non-text Contrast (WCAG 2.2). https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html
 
