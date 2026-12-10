@@ -744,11 +744,14 @@ the broader argument that vibe-coding tools homogenize web design.
   stack of defaults.
 
 **When it is broken.** White background, purple-to-blue gradient hero, centred headline,
-three feature cards with icons, default sans-serif, rounded-xl everything.
+three feature cards with icons, default sans-serif, rounded-xl everything. Newer models have
+their own defaults: a cream or off-white background, italic accent words in headlines,
+numbered "01/02/03" section labels, monospace labels, and pill-shaped buttons. Extend this
+list with the styles a first generated result falls back on.
 
 **See:** [two pairs of vibe-coded sites for different businesses that came out about 85% visually similar](https://arxiv.org/html/2609.38183v1#S4.F2); [example of an LLM's default minimalist layout overriding a regional design preference](https://arxiv.org/html/2603.13036v1#S2.F1)
 
-**Sources:** [Anthropic, "Frontend Aesthetics: A Prompting Guide", Claude Cookbook](https://github.com/anthropics/claude-cookbooks/blob/main/coding/prompting_for_frontend_aesthetics.ipynb); [Boussioux, Zhao and Cho, "One Tool, One Taste?", arXiv preprint, 2026](https://arxiv.org/abs/2609.38183); [Shin et al., "Interrogating Design Homogenization in Web Vibe Coding", arXiv preprint, 2026](https://arxiv.org/abs/2603.13036)
+**Sources:** [Anthropic, "Frontend Aesthetics: A Prompting Guide", Claude Cookbook](https://github.com/anthropics/claude-cookbooks/blob/main/coding/prompting_for_frontend_aesthetics.ipynb); [Anthropic, "Prompting Claude Opus 5.5", Frontend design defaults, Claude Platform docs](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5#frontend-design-defaults); [Boussioux, Zhao and Cho, "One Tool, One Taste?", arXiv preprint, 2026](https://arxiv.org/abs/2609.38183); [Shin et al., "Interrogating Design Homogenization in Web Vibe Coding", arXiv preprint, 2026](https://arxiv.org/abs/2603.13036)
 
 ### Decide the product's character before choosing styles
 
